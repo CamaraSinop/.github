@@ -9,9 +9,22 @@
 
 ---
 
-## ⭐ Em destaque: o aplicativo da Câmara
+## ⭐ Em destaque
 
-Um só aplicativo para **Android, iPhone e site**, desenvolvido e mantido pela equipe de tecnologia da própria Câmara, sem depender de fornecedor externo para evoluir.
+### 🎙️ [Painel de Controle de Vereadores](https://github.com/CamaraSinop/Painel-de-controle-vereadores) — em produção
+
+Sistema de **controle de tribuna** usado nas sessões plenárias: tempo de fala, apartes e telão, com acionamento de hardware.
+
+- **Painel do Presidente:** controle total da sessão em uma tela.
+- **Cronômetro do orador** com alertas visuais (verde, amarelo, vermelho) e **cronômetro de apartes** dedicado.
+- **Telão do plenário:** janela independente com orador, foto, partido e tempo.
+- **Arduino:** acionamento automático de relés de microfones e luzes de bancada.
+- **Transmissão ao vivo:** servidor web com WebSocket para o OBS Studio (lower thirds) e tablets.
+- Python, PyQt6 e Arduino, com instalador para Windows.
+
+### 📱 Aplicativo da Câmara — Android, iPhone e site
+
+Um só aplicativo, desenvolvido e mantido pela equipe de tecnologia da própria Câmara, sem depender de fornecedor externo para evoluir.
 
 | Para quem | O que resolve |
 |---|---|
@@ -59,7 +72,7 @@ Um só aplicativo para **Android, iPhone e site**, desenvolvido e mantido pela e
 
 ## 👤 Quem constrói
 
-Concepção, desenvolvimento e documentação por **Carlos Henrique**, setor de tecnologia da Câmara Municipal de Sinop.
+Concepção, desenvolvimento e documentação por **[Carlos H. Almeida](https://github.com/almeidasinop)**, setor de tecnologia da Câmara Municipal de Sinop.
 
 ---
 
